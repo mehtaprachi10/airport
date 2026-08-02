@@ -1,0 +1,25 @@
+# Node.js dependencies
+node_modules/
+
+# Build output directories
+dist/
+build/
+
+# Environment variable files containing secrets and local config
+.env
+.env.local
+
+# Lock file (optional to ignore if using yarn or pnpm instead)
+package-lock.json
+
+# Test coverage reports
+coverage/
+
+# macOS Finder metadata files
+.DS_Store
+
+# VS Code workspace settings and local editor state
+.vscode/
+
+# Log files
+*.log

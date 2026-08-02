@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background-color: #020617;
+  color: #f8fafc;
+}
+
+body.light-theme {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+body.radar-theme {
+  background-color: #000000;
+  color: #a7f3d0;
+}
+
+body.light-theme .bg-slate-950 {
+  background-color: #e2e8f0 !important;
+}
+
+body.light-theme .text-slate-100 {
+  color: #0f172a !important;
+}
